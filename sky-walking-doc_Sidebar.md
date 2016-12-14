@@ -1,6 +1,8 @@
 ### 2.x
 * Getting Started
   * [Quick Start](https://github.com/wu-sheng/sky-walking/wiki/2.0-Quick-Start)
+  * Run Server Docker Image
+  * Deploy Cluster
 * Application Toolkit
   * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
 * FAQ
