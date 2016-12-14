@@ -1,6 +1,9 @@
 ### 2.x
+* Getting Started
+  * [Quick Start](https://github.com/wu-sheng/sky-walking/wiki/2.0-Quick-Start)
 * Application Toolkit
-  * [Abstract](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
+  * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
+* FAQ
 
 ### 1.0
 * Develop Guides
