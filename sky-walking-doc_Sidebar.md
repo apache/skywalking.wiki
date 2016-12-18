@@ -9,6 +9,7 @@
   * Logging
     * [log4j](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-1.x)
     * [log4j2](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x)
+    * [logback](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-logback-1.x)
 * Test Cases
   * [Single Plugin Test Cases](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases)
   * Demo Application Cluster
