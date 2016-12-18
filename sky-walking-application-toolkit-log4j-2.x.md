@@ -2,7 +2,7 @@
 ```xml
    <dependency>
       <groupId>com.a.eye</groupId>
-      <artifactId>skywalking-toolkit-log4j-1.x</artifactId>
+      <artifactId>skywalking-toolkit-log4j-2.x</artifactId>
       <version>{project.release.version}</version>
    </dependency>
 ```
