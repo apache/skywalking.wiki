@@ -6,6 +6,9 @@
   * [Auto Supported Components](https://github.com/wu-sheng/sky-walking/wiki/2.0-Supported-components)
 * Application Toolkit
   * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
+  * Logging
+    * log4j
+    * [log4j2](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x)
 * Test Cases
   * [Single Plugin Test Cases](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases)
   * Demo Application Cluster
