@@ -1,5 +1,5 @@
 # What's sky-walking application toolkit?
-Sky-walking application toolkit a batch of library, provided by sky-walking tracer group. Using them, you can create a bridge between you application and sky-walking tracer. 
+Sky-walking application toolkit is a batch of library, provided by sky-walking tracer group. Using them, you can create a bridge between you application and sky-walking tracer. 
 
 _**Most important**_, they will not trigger any runtime or performance issues for your application, whether sky-walking tracer is active or not. 
 
