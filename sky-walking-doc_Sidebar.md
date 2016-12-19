@@ -13,7 +13,7 @@
   * [Trace Context](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace-context)
 * Test Cases
   * [Single Plugin Test Cases](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases)
-  * Demo Application Cluster
+  * [Demo Application Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster)
 * FAQ
 
 ### 1.0
