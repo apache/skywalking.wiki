@@ -1,4 +1,4 @@
-* v2.1-2017 [In the schedule]
+* v2.1-2017 [on dev]
 	* release a version following OpenTracing.io
 	* provide English doc as default. Also provide Chinese version on Gitbook or Wiki
 	
