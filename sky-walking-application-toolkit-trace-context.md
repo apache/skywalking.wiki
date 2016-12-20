@@ -6,6 +6,7 @@
       <version>${skywalking.version}</version>
    </dependency>
 ```
+&nbsp;&nbsp;&nbsp;[ ![Download](https://api.bintray.com/packages/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-trace-context/images/download.svg) ](https://bintray.com/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-trace-context/_latestVersion)
 
 * Use `TraceContext.traceId()` to retrieve the tracaId in any moment and anywhere.
 ```java
