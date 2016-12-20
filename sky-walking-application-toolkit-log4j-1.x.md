@@ -13,7 +13,7 @@
 log4j.appender.CONSOLE.layout=com.a.eye.skywalking.toolkit.log.log4j.v1.x.TraceIdPatternLayout
 ```
 
-* set `[%x]` in `layout.ConversionPattern` 
+* set `%x` in `layout.ConversionPattern` 
 ```properties
 log4j.appender.CONSOLE.layout.ConversionPattern=%d [%x] %-5p %c{1}:%L - %m%n
 ```
