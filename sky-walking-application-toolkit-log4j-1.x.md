@@ -6,6 +6,7 @@
       <version>{project.release.version}</version>
    </dependency>
 ```
+&nbsp;&nbsp;&nbsp;[ ![Download](https://api.bintray.com/packages/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-log4j-1.x/images/download.svg) ](https://bintray.com/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-log4j-1.x/_latestVersion)
 
 * Config a layout
 ```properties
