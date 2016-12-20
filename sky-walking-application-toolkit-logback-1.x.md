@@ -6,6 +6,7 @@
       <version>{project.release.version}</version>
    </dependency>
 ```
+&nbsp;&nbsp;&nbsp;[ ![Download](https://api.bintray.com/packages/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-log4j-2.x/images/download.svg) ](https://bintray.com/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-log4j-2.x/_latestVersion)
 
 * set `%tid` in `Pattern` section of logback.xml
 ```xml
