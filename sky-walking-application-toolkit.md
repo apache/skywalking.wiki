@@ -10,4 +10,4 @@ For now (since 2.0-2016), it's a very new characteristic in sky-walking. So it o
 
 So, we provide three application toolkit: toolkit-log4j-1.x, toolkit-log4j-2.x, toolkit-logback-1.x and toolkit-trace-context. All you needs are dependency and config. 
 
-_**Notice**: all toolkits's version should be as same as the tracer's version._
+_**Notice**: all toolkits library is on bitray.com/jcenter. And make sure their version should be as same as the tracer's version._
