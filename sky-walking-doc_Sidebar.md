@@ -15,6 +15,7 @@
   * [Single Plugin Test Cases](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases)
   * [Demo Application Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster)
 * FAQ
+  * [Docker Pull FAILURE](https://github.com/wu-sheng/sky-walking/wiki/FAQ_docker-pull-failure)
 
 ### 1.0
 * Develop Guides
