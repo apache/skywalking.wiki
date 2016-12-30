@@ -13,9 +13,9 @@
 log4j.appender.CONSOLE.layout=com.a.eye.skywalking.toolkit.log.log4j.v1.x.TraceIdPatternLayout
 ```
 
-* set `%x` in `layout.ConversionPattern` 
+* set `%T` in `layout.ConversionPattern` ( In 2.0-2016, you should use %x, [Why change?](https://github.com/wu-sheng/sky-walking/issues/77) )
 ```properties
-log4j.appender.CONSOLE.layout.ConversionPattern=%d [%x] %-5p %c{1}:%L - %m%n
+log4j.appender.CONSOLE.layout.ConversionPattern=%d [%T] %-5p %c{1}:%L - %m%n
 ```
 
 * When you use `-javaagent` to active the sky-waking tracer, log4j2 will output **traceId**, if it existed. If the tracer is inactive, the output will be `TID: N/A`.
