@@ -16,10 +16,12 @@
   * [Demo Application Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster)
 * FAQ
   * [`docker-compose pull` failure](https://github.com/wu-sheng/sky-walking/wiki/FAQ_docker-pull-failure)
+* Developer Guides
+  * [How to build](https://github.com/wu-sheng/sky-walking/wiki/2.0-How-to-build)
 
 ### 1.0
-* Develop Guides
+* Developer Guides
   * [Extend plugins](https://github.com/wu-sheng/sky-walking/wiki/1.0-Develop-Guide-of-Plugin)
 
 ### Inform
-* [RoadMap](https://github.com/wu-sheng/sky-walking/wiki/RoadMap)
+* [Roadmap](https://github.com/wu-sheng/sky-walking/wiki/RoadMap)
