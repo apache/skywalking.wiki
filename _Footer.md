@@ -1,1 +1,1 @@
-WIKI documents maintain by [@wu-sheng](https://github.com/wu-sheng)
+WIKI documents are maintained by [@wu-sheng](https://github.com/wu-sheng)
