@@ -18,6 +18,7 @@
   * [`docker-compose pull` failure](https://github.com/wu-sheng/sky-walking/wiki/FAQ_docker-pull-failure)
 * Developer Guides
   * [How to build](https://github.com/wu-sheng/sky-walking/wiki/2.0-How-to-build)
+  * [Change new version](https://github.com/wu-sheng/sky-walking/wiki/change--new-version-of-skywalking)
 
 ### 1.0
 * Developer Guides
