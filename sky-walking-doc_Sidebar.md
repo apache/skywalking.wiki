@@ -34,8 +34,8 @@
     * [logback组件](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-logback-1.x-chn)
   * [Trace上下文](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace-context-chn)
 * 测试用例
-  * [Single Plugin Test Cases](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases)
-  * [Demo Application Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster)
+  * [单插件测试用例](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases-chn)
+  * [测试应用集群](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster-chn)
 * 常见问题
   * [`docker-compose pull` failure](https://github.com/wu-sheng/sky-walking/wiki/FAQ_docker-pull-failure)
 * 开发者指南
