@@ -27,7 +27,7 @@
   * [部署生产集群](https://github.com/wu-sheng/sky-walking/wiki/2.0-Deploy-Cluster-chn)
   * [支持的组件](https://github.com/wu-sheng/sky-walking/wiki/2.0-Supported-components)
 * Application Toolkit，应用程序工具包
-  * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
+  * [概述](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-chn)
   * Logging
     * [log4j](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-1.x)
     * [log4j2](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x)
