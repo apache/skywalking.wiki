@@ -43,9 +43,9 @@
   * [Change project version](https://github.com/wu-sheng/sky-walking/wiki/change-project-version)
 
 
-### 1.0
-* Developer Guides
-  * [Extend plugins](https://github.com/wu-sheng/sky-walking/wiki/1.0-Develop-Guide-of-Plugin)
+### 1.0 中文文档
+* 开发者指南
+  * [如果扩展组件](https://github.com/wu-sheng/sky-walking/wiki/1.0-Develop-Guide-of-Plugin)
 
 ### Inform
 * [Roadmap](https://github.com/wu-sheng/sky-walking/wiki/RoadMap)
