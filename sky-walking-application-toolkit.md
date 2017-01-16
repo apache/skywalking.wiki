@@ -8,6 +8,6 @@ For now (since 2.0-2016), it's a very new characteristic in sky-walking. So it o
 * Allow the common open-source log components to output logs bounding traceid in the context. 
 * Allow to get the traceId of current context, in anywhere of the application code.
 
-So, we provide three application toolkit: toolkit-log4j-1.x, toolkit-log4j-2.x, toolkit-logback-1.x and toolkit-trace-context. All you needs are dependency and config. 
+So, in 2.0-2016, we provide four application toolkit: toolkit-log4j-1.x, toolkit-log4j-2.x, toolkit-logback-1.x and toolkit-trace-context. All you needs are dependency and config. 
 
 _**Notice**: all toolkits library is on bitray.com/jcenter. And make sure their version should be as same as the tracer's version._
