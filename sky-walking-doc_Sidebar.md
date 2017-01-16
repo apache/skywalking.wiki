@@ -22,10 +22,10 @@
 
 ### 2.x 中文文档
 * 快速入门
-  * [Quick Start](https://github.com/wu-sheng/sky-walking/wiki/2.0-Quick-Start)
-  * [Docker Image Mode](https://github.com/wu-sheng/sky-walking/wiki/2.0-Run-Server-Docker-Images)
-  * [Deploy Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Deploy-Cluster)
-  * [Auto Supported Components](https://github.com/wu-sheng/sky-walking/wiki/2.0-Supported-components)
+  * [快速开始](https://github.com/wu-sheng/sky-walking/wiki/2.0-Quick-Start-chn)
+  * [Docker镜像模式](https://github.com/wu-sheng/sky-walking/wiki/2.0-Run-Server-Docker-Images-chn)
+  * [部署生产集群](https://github.com/wu-sheng/sky-walking/wiki/2.0-Deploy-Cluster-chn)
+  * [支持的组件](https://github.com/wu-sheng/sky-walking/wiki/2.0-Supported-components)
 * Application Toolkit，应用程序工具包
   * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
   * Logging
