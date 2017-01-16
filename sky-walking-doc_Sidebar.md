@@ -28,11 +28,11 @@
   * [支持的组件](https://github.com/wu-sheng/sky-walking/wiki/2.0-Supported-components)
 * Application Toolkit，应用程序工具包
   * [概述](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-chn)
-  * Logging
-    * [log4j](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-1.x-chn)
-    * [log4j2](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x-chn)
-    * [logback](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-logback-1.x-chn)
-  * [Trace Context](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace-context-chn)
+  * 日志组件
+    * [log4j组件](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-1.x-chn)
+    * [log4j2组件](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x-chn)
+    * [logback组件](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-logback-1.x-chn)
+  * [Trace上下文](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace-context-chn)
 * 测试用例
   * [Single Plugin Test Cases](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases)
   * [Demo Application Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster)
