@@ -29,10 +29,10 @@
 * Application Toolkit，应用程序工具包
   * [概述](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-chn)
   * Logging
-    * [log4j](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-1.x)
-    * [log4j2](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x)
-    * [logback](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-logback-1.x)
-  * [Trace Context](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace-context)
+    * [log4j](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-1.x-chn)
+    * [log4j2](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x-chn)
+    * [logback](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-logback-1.x-chn)
+  * [Trace Context](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace-context-chn)
 * 测试用例
   * [Single Plugin Test Cases](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases)
   * [Demo Application Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster)
