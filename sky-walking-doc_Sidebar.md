@@ -39,7 +39,7 @@
 * 常见问题
   * [`docker-compose pull` failure](https://github.com/wu-sheng/sky-walking/wiki/FAQ_docker-pull-failure)
 * 开发者指南
-  * [How to build](https://github.com/wu-sheng/sky-walking/wiki/2.0-How-to-build)
+  * [如何进行本地编译](https://github.com/wu-sheng/sky-walking/wiki/2.0-How-to-build-chn)
   * [Change project version](https://github.com/wu-sheng/sky-walking/wiki/change-project-version)
 
 
