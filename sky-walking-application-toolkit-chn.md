@@ -10,4 +10,6 @@ _**最为重要的是**_, 即使你移除sky-walking的探针，或者不激活�
 
 在2.0-2016版本中，我们提供了四种工具包：toolkit-log4j-1.x, toolkit-log4j-2.x, toolkit-logback-1.x and toolkit-trace-context.你只需要依赖并配置使用即可。
 
+在2.1-2017版本中，skywalking开始支持OpenTracing官方标准，并成为`Supported Tracers`列表成员。因此，你的应用程序或者你使用的任何框架，如果支持OpenTracing，使用OpenTracing API创建span，进行tag、log操作的话，则你可以直接在分布式调用链中，看到这些节点信息。
+
 _**注意**: 所有的应用程序工具包都托管在bitray.com/jcenter. 同时请确保你使用的开发工具包和sky-walking的agent探针版本一致._
