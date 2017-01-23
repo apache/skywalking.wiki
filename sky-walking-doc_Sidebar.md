@@ -3,7 +3,7 @@
   * [Quick Start](https://github.com/wu-sheng/sky-walking/wiki/2.0-Quick-Start)
   * [Docker Image Mode](https://github.com/wu-sheng/sky-walking/wiki/2.0-Run-Server-Docker-Images)
   * [Deploy Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Deploy-Cluster)
-  * [Auto Supported Components](https://github.com/wu-sheng/sky-walking/wiki/2.0-Supported-components)
+  * [Auto Supported Components](https://github.com/wu-sheng/sky-walking/wiki/2.x-Supported-components)
 * Application Toolkit
   * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
   * Logging
@@ -25,7 +25,7 @@
   * [快速开始](https://github.com/wu-sheng/sky-walking/wiki/2.0-Quick-Start-chn)
   * [Docker镜像模式](https://github.com/wu-sheng/sky-walking/wiki/2.0-Run-Server-Docker-Images-chn)
   * [部署生产集群](https://github.com/wu-sheng/sky-walking/wiki/2.0-Deploy-Cluster-chn)
-  * [支持的组件](https://github.com/wu-sheng/sky-walking/wiki/2.0-Supported-components)
+  * [支持的组件](https://github.com/wu-sheng/sky-walking/wiki/2.x-Supported-components)
 * Application Toolkit，应用程序工具包
   * [概述](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-chn)
   * 日志组件
