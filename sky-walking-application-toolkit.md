@@ -10,4 +10,6 @@ For now (since 2.0-2016), it's a very new characteristic in sky-walking. So it o
 
 So, in 2.0-2016, we provide four application toolkit: toolkit-log4j-1.x, toolkit-log4j-2.x, toolkit-logback-1.x and toolkit-trace-context. All you needs are dependency and config. 
 
+In 2.1-2017, I bring skywalking to join the opentracing `Supported Tracers` list. As your applications or any frameworks, which support opentracing, use OpenTracing API to create span, tag and log, then you can see them in distributed traces.
+
 _**Notice**: all toolkits library is on bitray.com/jcenter. And make sure their version should be as same as the tracer's version._
