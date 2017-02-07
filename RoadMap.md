@@ -1,5 +1,5 @@
 * v2.2-2017
-        * support more plugins
+  * support more plugins
 		* [RocketMQ](https://github.com/apache/incubator-rocketmq)
 
 * v2.1-2017 [on test]
