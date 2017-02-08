@@ -2,7 +2,7 @@
   * support more plugins
 		* [RocketMQ](https://github.com/apache/incubator-rocketmq)
 
-* v2.1-2017 [on test]
+* v2.1-2017
 	* release a version following OpenTracing Spec
 	* provide English doc as default. Also provide Chinese version on Gitbook or Wiki
 	
