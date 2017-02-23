@@ -1,3 +1,7 @@
+### 3.0
+* Articles
+  * [Trace a distributed services chain](https://github.com/wu-sheng/sky-walking/wiki/3.0-Trace-a-distributed-services-chain)
+
 ### 2.x
 * Getting Started
   * [Quick Start](https://github.com/wu-sheng/sky-walking/wiki/2.0-Quick-Start)
