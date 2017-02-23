@@ -1,4 +1,4 @@
-### 3.0
+### 3.x
 * Articles
   * [Trace a distributed services chain](https://github.com/wu-sheng/sky-walking/wiki/3.0-Trace-a-distributed-services-chain)
 
