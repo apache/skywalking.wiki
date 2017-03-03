@@ -5,6 +5,7 @@ Tables list all standard Span tags and logging keys in all supported components.
 ### Catch an exception
 - In sky-walking auto-instrumentation mechanism, if any span catches an exception(Throwable.class in Java), we assume this equals execution failure.
 - In your own extend-plugins/manual-opentracing, this is another story. You can only log an exception, but do not process as an error.
+- **Besides this section, this doc will not describe the error things, again, in other circumstances.**
 
 Here is table about tags and error-logging keys:
 - tags
@@ -20,4 +21,5 @@ Here is table about tags and error-logging keys:
 |event|`string:error`||
 |error.kind| | `Throwable.getClass().getName()`|
 |message| | `Throwable.getMessage()`|
-|stack| | A stack trace in platform-conventional format|
+|stack| | A stack trace in Java format. Something likes `e.printStackTrace()`|
+
