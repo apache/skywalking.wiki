@@ -9,15 +9,15 @@ Tables list all standard Span tags and logging keys in all sky-walking auto-inst
 Here is table about tags and error-logging keys:
 - tags
 
-| Span tag 名称 | 取值(常量)    |
+| Span tag 名称 | Value(const)    |
 |:--------------|:-----|
 |error| `boolean:true`|
 
 - error-logging keys
 
-| Span log field 名称 | 取值(常量)    | 描述 |
+| Span log field 名称 | Value(const)   | Notes |
 |:--------------------|:--------|:-------------------|
 |event|`string:error`||
 |error.kind| | `Throwable.getClass().getName()`|
 |message| | `Throwable.getMessage()`|
-|stack| | 通过字符串描述堆栈信息|
+|stack| | A stack trace in platform-conventional format|
