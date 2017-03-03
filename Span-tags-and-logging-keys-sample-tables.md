@@ -1,5 +1,5 @@
 ## Why list all tags and logging keys
-Tables list all standard Span tags and logging keys in all sky-walking auto-instrumentation tracer supported components. Nearly all these tags and logging keys are used in analysis backend, so if you want to extend the plugins or use OpenTracing-toolkit to trace your application, this will become a good demo about how to tag and log.
+Tables list all standard Span tags and logging keys in all supported components. Nearly all these tags and logging keys are used in analysis backend, so if you want to extend the plugins or use OpenTracing-toolkit to trace your application, this will become a good demo about how to tag and log.
 
 ## Special circumstances
 ### Catch an exception
