@@ -1,6 +1,7 @@
 ### 3.x
 * Articles
   * [Trace a distributed services chain](https://github.com/wu-sheng/sky-walking/wiki/3.0-Trace-a-distributed-services-chain)
+  * [Span Tags sample tables](https://github.com/wu-sheng/sky-walking/wiki/Span-Tags-sample-tables)
 
 ### 2.x
 * Getting Started
