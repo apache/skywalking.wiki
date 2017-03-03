@@ -10,13 +10,13 @@ Tables list all standard Span tags and logging keys in all supported components.
 Here is table about tags and error-logging keys:
 - tags
 
-| Span tag 名称 | Value(const)    |
+| Span tag | Value(const)    |
 |:--------------|:-----|
 |error| `boolean:true`|
 
 - error-logging keys
 
-| Span log field 名称 | Value(const)   | Notes |
+| Span log field | Value(const)   | Notes |
 |:--------------------|:--------|:-------------------|
 |event|`string:error`||
 |error.kind| | `Throwable.getClass().getName()`|
