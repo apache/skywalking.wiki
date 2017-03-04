@@ -23,3 +23,130 @@ Here is table about tags and error-logging keys:
 |message| | `Throwable.getMessage()`|
 |stack| | A stack trace in Java format. Something likes `e.printStackTrace()`|
 
+## Example Span tags of plugins
+### Tomcat
+Here is table about span tags of Tomcat plugin
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:Tomcat`|
+|span.layer| `string:http`|
+|span.kind| `string:server`|
+|status_code| `int:200`|
+|url| `string:http://localhost:8080/portal`|
+
+
+### Motan
+Here is table about span tags of Motan plugin
+
+- Tags of provider span
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:Motan`|
+|span.layer| `string:rpc`|
+|span.kind| `string:server`|
+
+- Tags of consumer span
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:Motan`|
+|span.layer| `string:rpc`|
+|span.kind| `string:client`|
+|peer.host| `string:192.168.1.8`|
+|peer.port| `int:8002`|
+|url| `string:motan://192.168.1.8:8002/default_rpc/com.a.eye.skywalking.test.cache.CacheService/1.0/referer`|
+
+- Tags of open tracing span ()
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|requestId| `string:1560920164350820357`|
+
+### Jedis
+Here is table about span tags of jedis plugin
+
+- Tags of single redis server
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:Redis`|
+|span.layer| `string:db`|
+|db.type| `string:Redis`|
+|db.statement (optional) | `string:get test`|
+|peer.host| `string:127.0.0.1`|
+|peer.port| `int:6379`|
+
+- Tags of redis cluster
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:Redis`|
+|span.layer| `string:db`|
+|db.type| `string:Redis`|
+|db.statement (optional) | `string:set test`|
+|peers| `string:127.0.0.1:6379;127.0.0.1:16379;`|
+
+### HttpClient
+Here is table about span tags of HttpClient plugin
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:HttpClient`|
+|span.layer| `string:http`|
+|span.kind| `string:client`|
+|status_code| `int:200`|
+|peer.host|`string:192.168.1.8`|
+|peer.port|`int:20880`|
+|url|`string:http://192.168.1.8/persistence/quary`
+
+### Dubbo
+Here is table about span tags of Dubbo plugin
+
+- Tags of provider span
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:Dubbo`|
+|span.layer| `string:rpc`|
+|span.kind| `string:server`|
+
+- Tags of consumer span
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:Dubbo`|
+|span.layer| `string:rpc`|
+|span.kind| `string:client`|
+|peer.host| `string:192.168.1.8`|
+|peer.port| `int:20880`|
+|url| `string:rest://192.168.1.8:20880/default_rpc/com.a.eye.skywalking.test.persistence.PersistenceService.query(String)`|
+
+
+### Mysql
+Here is table about span tags of Mysql plugin
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:Mysql`|
+|span.layer| `string:db`|
+|span.instance| `string:skywalking-test`|
+|db.type| `string:sql`|
+|db.statement (optional) | `string:SELECT id, CACHE_VALUE, CACHE_KEY FROM CACHE_TABLE WHERE CACHE_KEY = ?`|
+|peer.host| `string:127.0.0.1`|
+|peer.port| `int:3307`|
+
+
+### H2
+Here is table about span tags of H2 plugin
+
+| Span tag | Value(const)    |
+|:--------------|:-----|
+|component| `string:H2`|
+|span.layer| `string:db`|
+|span.instance| `string:dataSource`|
+|db.type| `string:sql`|
+|db.statement (optional) | `string:SELECT id, CACHE_VALUE, CACHE_KEY FROM CACHE_TABLE WHERE CACHE_KEY = ?`|
+|peer.host| `string:localhost`|
+|peer.port| `int:-1`|
