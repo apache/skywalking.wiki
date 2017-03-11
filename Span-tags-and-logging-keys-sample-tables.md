@@ -102,11 +102,10 @@ Here is the table of span tags span in client side.
 |peer.port|| request port. e.g. `int:8002`|
 |url|| request service url. e.g. `string:motan://192.168.1.8:8002/default_rpc/com.a.eye.skywalking.test.cache.CacheService/1.0/referer`|
 
-### DB
+### JDBI-supported-DB 
 The operation name of DB plugin span format is [component]/JDBI/[component]/[operation name], e.g.
 `H2/JDBI/PreparedStatement/executeQuery` or `Mysql/JDBI/Statement/executeQuery` or
-`Oracle/JDBI/PreparedCallable/execute`, but operation name of jedis plugin format is Jedis/[operation name]. e.g.
-`Jedis/set`.
+`Oracle/JDBI/PreparedCallable/execute`.
 
 #### H2
 
@@ -122,9 +121,23 @@ Here is table about span tags of H2 plugin
 |peer.host|| db host. e.g. `string:localhost`|
 |peer.port|| db port. the value may be is -1 if h2 running with file mode or memory mode. e.g. `int:8002` or `int:-1`|
 
-#### Jedis
+#### Mysql
+Here is table about span tags of Mysql plugin
 
-Here is table about span tags of single redis server
+| Span tag | Value(const)    |Notes|
+|:---------|:----------------|:----|
+|component| `string:Mysql`||
+|span.layer| `string:db`||
+|db.type| `string:sql`||
+|span.instance||database name. e.g. `string:skywalking-test`|
+|db.statement (optional) ||execute sql. e.g. `string:SELECT id, CACHE_VALUE, CACHE_KEY FROM CACHE_TABLE WHERE CACHE_KEY = ?`|
+|peer.host|| mysql host. e.g. `string:127.0.0.1`|
+|peer.port|| mysql port. e.g. `int:3307`|
+
+### Jedis
+
+Here is table about span tags of single redis server. The operation name of jedis plugin format is Jedis/[operation name]. e.g.
+`Jedis/set`.
 
 | Span tag | Value(const)    |Notes|
 |:---------|:----------------|:----|
@@ -142,19 +155,5 @@ Here is table about span tags of redis cluster.
 |component| `string:Redis`||
 |span.layer| `string:db`||
 |db.type| `string:Redis`||
-|db.statement (optional) | operation name and operation key. e.g. `string:set test`|
+|db.statement (optional) | |operation name and operation key. e.g. `string:set test`|
 |peers||redis host and port. e.g. `string:127.0.0.1:6379;127.0.0.1:16379;`|
-
-
-#### Mysql
-Here is table about span tags of Mysql plugin
-
-| Span tag | Value(const)    |Notes|
-|:---------|:----------------|:----|
-|component| `string:Mysql`||
-|span.layer| `string:db`||
-|db.type| `string:sql`||
-|span.instance||database name. e.g. `string:skywalking-test`|
-|db.statement (optional) ||execute sql. e.g. `string:SELECT id, CACHE_VALUE, CACHE_KEY FROM CACHE_TABLE WHERE CACHE_KEY = ?`|
-|peer.host|| mysql host. e.g. `string:127.0.0.1`|
-|peer.port|| mysql port. e.g. `int:3307`|
