@@ -9,3 +9,15 @@ Chinese Document chapters are also available now.（中文文档已开放，可�
 All chats should stay on E-mail or gitter. [![Join the chat at https://gitter.im/sky-walking/Lobby](https://badges.gitter.im/sky-walking/Lobby.svg)](https://gitter.im/sky-walking/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 If anyone want to add something to the wiki, you can open an issue, or mail me.
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+---
+**Welcome Donate**
+
+<img src="https://github.com/wu-sheng/sky-walking/blob/master/docs/donate.jpg" height="200px"/>
+
+We can develop new supported components for you, in paid time.
