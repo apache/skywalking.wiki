@@ -11,8 +11,9 @@ All chats should stay on E-mail or gitter. [![Join the chat at https://gitter.im
 If anyone want to release related articles here, you can open an issue, or mail me.
 
 ---
-**Welcome Donate**
+**Welcome Donate，捐赠**
 
 <img src="https://github.com/wu-sheng/sky-walking/blob/master/docs/donate.jpg" height="200px"/>
 
-We can develop new supported components for you, in paid time.
+Also, we can develop new supported components for you, in paid time. <br/>
+同时，我们支持在有偿条件下，为付费用户，支持新的追踪组件。
