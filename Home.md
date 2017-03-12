@@ -11,9 +11,6 @@ All chats should stay on E-mail or gitter. [![Join the chat at https://gitter.im
 If anyone want to add something to the wiki, you can open an issue, or mail me.
 
 <br/>
-<br/>
-<br/>
-<br/>
 
 ---
 **Welcome Donate**
