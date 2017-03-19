@@ -1,6 +1,6 @@
 ### 3.x
 * Articles
-  * [TraceSegment in JSON format, in collector receive service](https://github.com/wu-sheng/sky-walking/wiki/3.0-Collector-TraceSegment-in-JSON-format)
+  * [Collector REST-Service [POST] /skywalking/trace/segment](https://github.com/wu-sheng/sky-walking/wiki/3.0-Collector-TraceSegment-in-JSON-format)
   * [Trace a distributed services chain](https://github.com/wu-sheng/sky-walking/wiki/3.0-Trace-a-distributed-services-chain)
   * [Span tags and logging keys sample tables](https://github.com/wu-sheng/sky-walking/wiki/Span-tags-and-logging-keys-sample-tables)
 
