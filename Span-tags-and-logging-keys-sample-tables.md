@@ -143,6 +143,7 @@ Here is table about span tags of single redis server. The operation name of jedi
 |:---------|:----------------|:----|
 |component| `string:Redis`||
 |span.layer| `string:db`||
+|span.kind| `string:client`||
 |db.type| `string:redis-jedis`||
 |db.statement (optional)|| operation name and operation key. e.g. `string:get test`|
 |peer.host||redis host. e.g. `string:127.0.0.1`|
@@ -154,6 +155,7 @@ Here is table about span tags of redis cluster.
 |:---------|:----------------|:----|
 |component| `string:Redis`||
 |span.layer| `string:db`||
+|span.kind| `string:client`||
 |db.type| `string:Redis`||
 |db.statement (optional) | |operation name and operation key. e.g. `string:set test`|
 |peers||redis host and port. e.g. `string:127.0.0.1:6379;127.0.0.1:16379;`|
