@@ -1,4 +1,4 @@
-## Table listing all config item in "sky-walking.config"
+## Example all config items in "sky-walking.config"
 
 ```properties
 # Application code is showed in sky-walking-ui.
