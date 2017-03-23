@@ -1,5 +1,6 @@
 ### 3.x
 * Articles
+  * ["sky walking.config" walkthrough](https://github.com/wu-sheng/sky-walking/wiki/%22sky-walking.config%22-walkthrough)
   * [Collector REST-Service [POST] /segments](https://github.com/wu-sheng/sky-walking/wiki/3.0-Collector-TraceSegment-in-JSON-format)
   * [Trace a distributed services chain](https://github.com/wu-sheng/sky-walking/wiki/3.0-Trace-a-distributed-services-chain)
   * [Span tags and logging keys sample tables](https://github.com/wu-sheng/sky-walking/wiki/Span-tags-and-logging-keys-sample-tables)
