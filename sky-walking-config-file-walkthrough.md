@@ -1,3 +1,11 @@
+## What is `sky-walking.config` file?
+`sky-walking.config` file is an important config file for sky-walking agent. The agent locates the file in following order:
+1. Path from SystemProperty. Using `-DconfigPath` in your JVM args.
+1. Classpath. Loading by `Class.getResourceAsStream("/sky-walking.config")`.
+1. Path, where agent.jar is.
+
+If no found in any path, agent is still going to run in default config. **But two config must be set, otherwise, your application will stop with an `ExceptionInInitializerError`**.
+
 ## Example all config items in "sky-walking.config"
 
 ```properties
