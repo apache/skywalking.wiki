@@ -1,4 +1,6 @@
 ### 3.x
+* Getting Started
+  * [Supported Frameworks](https://github.com/wu-sheng/sky-walking/wiki/3.0-supported-list)
 * Articles
   * ["sky-walking.config" file walkthrough](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-config-file-walkthrough)
   * [Collector REST-Service [POST] /segments](https://github.com/wu-sheng/sky-walking/wiki/3.0-Collector-TraceSegment-in-JSON-format)
