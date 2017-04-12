@@ -1,6 +1,7 @@
 ### 3.x
 * Getting Started
   * [Deploy cluster](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
+  * [Deploy javaagent](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-skywalking-agent)
   * [Supported middlewares, frameworks and libraries](https://github.com/wu-sheng/sky-walking/wiki/3.0-supported-list)
 * Articles
   * ["sky-walking.config" file walkthrough](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-config-file-walkthrough)
