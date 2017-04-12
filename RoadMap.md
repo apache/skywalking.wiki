@@ -1,6 +1,15 @@
+
+* v3.0-2017
+  * New collector with analytical and cluster ability.
+  * New trace data structure.
+  * Support trace sampling.
+  * [New UI](https://github.com/wu-sheng/sky-walking-ui), including cluster topological graph, trace query, exception/error trend.
+
+* v2.3-2017
+  * fix [#104](https://github.com/wu-sheng/sky-walking/issues/103)
+
 * v2.2-2017
-  * support more plugins
-		* [RocketMQ](https://github.com/apache/incubator-rocketmq)
+  * fix [#103](https://github.com/wu-sheng/sky-walking/issues/103)
 
 * v2.1-2017
 	* release a version following OpenTracing Spec
