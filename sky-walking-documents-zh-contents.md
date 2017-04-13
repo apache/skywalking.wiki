@@ -34,5 +34,3 @@
 ## 入门阅读资料
 由于APM和分布式追踪对于很多使用者是全新的概念，强烈建议阅读以下资料，将有助于理解相关概念：
 * [OpenTracing中文版](https://github.com/opentracing-contrib/opentracing-specification-zh)
-
-## 目录
