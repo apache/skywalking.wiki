@@ -4,7 +4,6 @@
   * APM相关介绍资料
     * [APM简介（百度百科）](http://baike.baidu.com/link?url=HizLjnUrwvXqPQ4fZH_MA81MA7R_sE-kpdEIfuUHf-yNHhPiEkA97_7FshVR6raiZL6pvbChTZSIgrC1lY6lhq)
     * [OpenTracing中文版](https://github.com/opentracing-contrib/opentracing-specification-zh)
-    * [扩展阅读](https://github.com/wu-sheng/sky-walking/wiki/extended-reading-zh)
   * Application Toolkit，应用程序工具包
     * [概述](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-chn)
     * 日志组件
