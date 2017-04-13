@@ -1,4 +1,6 @@
 ### 3.x
+* 中文文档
+  * [项目简介](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-documents-zh-contents)
 * Getting Started
   * [Deploy cluster](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
   * [Deploy javaagent](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-skywalking-agent)
