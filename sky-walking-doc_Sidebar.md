@@ -2,7 +2,7 @@
 * 中文文档
   * [项目简介](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-documents-zh-contents)
   * APM相关介绍资料
-    * [APM简介](http://baike.baidu.com/link?url=HizLjnUrwvXqPQ4fZH_MA81MA7R_sE-kpdEIfuUHf-yNHhPiEkA97_7FshVR6raiZL6pvbChTZSIgrC1lY6lhq)
+    * [APM简介（百度百科）](http://baike.baidu.com/link?url=HizLjnUrwvXqPQ4fZH_MA81MA7R_sE-kpdEIfuUHf-yNHhPiEkA97_7FshVR6raiZL6pvbChTZSIgrC1lY6lhq)
     * [OpenTracing中文版](https://github.com/opentracing-contrib/opentracing-specification-zh)
   * Application Toolkit，应用程序工具包
     * [概述](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-chn)
