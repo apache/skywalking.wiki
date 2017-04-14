@@ -1,6 +1,12 @@
 
 * v3.1-2017
-  * Rename the project from `com.a.eye.skywalking` to `org.skywalking.apm`. Because, at this moment, we have our official website. **www.skywalking.org**
+  * Rename the package-name from `com.a.eye.skywalking` to `org.skywalking.apm`. 
+  * Official website: **www.skywalking.org**
+  * New `groupId` and `artifactId`
+```xml
+<groupId>org.skywalking</groupId>
+<artifactId>apm-*</artifactId>
+```
 
 * v3.0.1-2017
   * Improve performance of `Collector`.
