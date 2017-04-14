@@ -4,7 +4,7 @@
 从3.0开始，我们将提供完整的中文文档。方便国内的使用者。
 
 * 全自动探针监控，**不需要修改应用程序代码**。[查看支持的中间件和组件库列表](https://github.com/wu-sheng/sky-walking/wiki/3.0-supported-list)
-* 支持手动探针监控, 提供了支持OpenTracing标准的SDK。覆盖范围扩大到OpenTracing支持的组件。[查看符合OpenTracing支持列表](https://github.com/opentracing-contrib/meta)
+* 支持手动探针监控, 提供了支持OpenTracing标准的SDK。覆盖范围扩大到OpenTracing-Java支持的组件。[查看OpenTracing组件支持列表](https://github.com/opentracing-contrib/meta)
 * 自动监控和手动监控可以同时使用，使用手动监控弥补自动监控不支持的组件，甚至私有化组件。
 * 纯Java后端分析程序，提供RESTful服务，可为其他语言探针提供分析能力。
 * 高性能纯流式分析。
