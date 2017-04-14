@@ -1,4 +1,11 @@
 
+* v3.1-2017
+  * Rename the project from `com.a.eye.skywalking` to `org.skywalking.apm`. Because, at this moment, we have our official website. **www.skywalking.org**
+
+* v3.0.1-2017
+  * Improve performance of `Collector`.
+  * Fix `preview-version` bug.
+
 * v3.0-2017
   * New collector with analytical and cluster ability.
   * New trace data structure.
