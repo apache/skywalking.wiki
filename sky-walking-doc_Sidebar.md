@@ -21,6 +21,7 @@
   * Getting Started
     * [Deploy cluster](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
     * [Deploy javaagent](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-skywalking-agent)
+    * [Deploy docker image](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-docker-image)
     * [Supported middlewares, frameworks and libraries](https://github.com/wu-sheng/sky-walking/wiki/3.0-supported-list)
   * Application Toolkit
     * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
