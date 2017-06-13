@@ -4,7 +4,7 @@
 1. Classpath. Loading by `Class.getResourceAsStream("/sky-walking.config")`.
 1. Path, where agent.jar is.
 
-If no found in any path, agent is still going to run in default config. **But two config must be set, otherwise, your application will stop with an `ExceptionInInitializerError`**.
+If no found in any path, agent is still going to run in default config. **You must set `-DapplicationCode=test-service -Dservers=127.0.0.1:7001` through JVM args, otherwise, your application will stop with an `ExceptionInInitializerError`**.
 
 ## Example all config items in "sky-walking.config"
 
