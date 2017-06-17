@@ -4,7 +4,7 @@
   * [部署collector](https://github.com/wu-sheng/sky-walking/wiki/3.0-部署collector)
   * [部署探针Agent](https://github.com/wu-sheng/sky-walking/wiki/3.0-部署探针Agent)
   * [部署Collector镜像](https://github.com/wu-sheng/sky-walking/wiki/3.0-部署Collector镜像)
-  * [中间件，框架与类库支持列表](https://github.com/wu-sheng/sky-walking/wiki/3.0-supported-list)
+  * [中间件，框架与类库支持列表](https://github.com/wu-sheng/sky-walking/wiki/3.1-supported-list)
   * APM相关介绍资料
     * [APM简介（百度百科）](http://baike.baidu.com/link?url=HizLjnUrwvXqPQ4fZH_MA81MA7R_sE-kpdEIfuUHf-yNHhPiEkA97_7FshVR6raiZL6pvbChTZSIgrC1lY6lhq)
     * [OpenTracing中文版](https://github.com/opentracing-contrib/opentracing-specification-zh)
@@ -23,7 +23,7 @@
     * [Deploy cluster](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
     * [Deploy javaagent](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-skywalking-agent)
     * [Deploy docker image](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-docker-image)
-    * [Supported middlewares, frameworks and libraries](https://github.com/wu-sheng/sky-walking/wiki/3.0-supported-list)
+    * [Supported middlewares, frameworks and libraries](https://github.com/wu-sheng/sky-walking/wiki/3.1-supported-list)
   * Application Toolkit
     * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
     * Logging
