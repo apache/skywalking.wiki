@@ -23,11 +23,14 @@
 （以加入团队时间排序）
 
 ## 典型功能截图
-- 全自动探查应用拓扑关系，调用方向以及调用流量
-<img src="https://sky-walking.github.io/page-resources/3.0/topological_graph.png?forceUpdate=0"/>
+- 基于Spring Cloud的应用集群，探查应用拓扑关系，调用方向以及调用流量
+<img src="https://sky-walking.github.io/page-resources/3.1/topological_graph.png?forceUpdate=0"/>
+
+- 基于Dubbo/Motan的应用集群，探查应用拓扑关系，调用方向以及调用流量
+<img src="https://sky-walking.github.io/page-resources/3.1/topological_graph_test_project.png?forceUpdate=0"/>
 
 - 分布式调用链查询
-<img src="https://sky-walking.github.io/page-resources/3.0/trace_segment.png"/>
+<img src="https://sky-walking.github.io/page-resources/3.1/trace_segment.png"/>
 
 - 追踪点明细信息
 <img src="https://sky-walking.github.io/page-resources/3.0/span.png" />
