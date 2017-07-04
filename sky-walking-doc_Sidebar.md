@@ -20,7 +20,7 @@
     * [测试应用集群](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster-chn)
 * Documents
   * Getting Started
-    * [Deploy cluster](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
+    * [Deploy collector](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
     * [Deploy javaagent](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-skywalking-agent)
     * [Deploy docker image](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-docker-image)
     * [Supported middlewares, frameworks and libraries](https://github.com/wu-sheng/sky-walking/wiki/3.1-supported-list)
