@@ -1,4 +1,10 @@
-    // Serial collector
+* GC介绍（英文）
+
+  http://www.cubrid.org/blog/understanding-java-garbage-collection
+
+* GC 分类信息： 
+```
+  // Serial collector
     public static final String METRIC_GC_SERIAL_OLDGEN_COUNT = "MarkSweepCompact.count";
     public static final String METRIC_GC_SERIAL_OLDGEN_TIME = "MarkSweepCompact.time";
     public static final String METRIC_GC_SERIAL_NEWGEN_COUNT = "Copy.count";
@@ -60,3 +66,4 @@
     public static final String METRIC_MEMORY_POOLS_G1_SURVIVOR_USAGE = "pools.G1-Survivor-Space.usage";
     public static final String METRIC_MEMORY_POOLS_G1_PERMGEN_USAGE = "pools.G1-Perm-Gen.usage";
     public static final String METRIC_MEMORY_POOLS_G1_METASPACE_USAGE = "pools.Metaspace.usage";
+```
