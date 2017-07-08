@@ -1,3 +1,12 @@
+* v3.2
+  * Provide new agent core, with much better performance and adaptation.
+  * Support trace ignore and sample.
+  * Use new collector modularization architecture.
+  * Support collector cluster with zookeeper, replaced akka component.
+  * New feature for services.
+  * Used GPRC to replace HTTP for uplinking trace, JVM and compress mapping data.
+  * Supported Application instance discovery.
+  * Supported Spring Stream and Cloud Bus. By providing RabbitMQ, Kafka(default off) plugins.
 
 * v3.1-2017
   * Rename the package-name from `com.a.eye.skywalking` to `org.skywalking.apm`. 
