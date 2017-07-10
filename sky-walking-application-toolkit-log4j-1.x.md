@@ -1,16 +1,16 @@
 * Dependency the toolkit, such as using maven or gradle
 ```xml
    <dependency>
-      <groupId>com.a.eye</groupId>
-      <artifactId>skywalking-toolkit-log4j-1.x</artifactId>
+      <groupId>org.skywalking</groupId>
+      <artifactId>apm-toolkit-log4j-1.x</artifactId>
       <version>{project.release.version}</version>
    </dependency>
 ```
-&nbsp;&nbsp;&nbsp;[ ![Download](https://api.bintray.com/packages/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-log4j-1.x/images/download.svg) ](https://bintray.com/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-log4j-1.x/_latestVersion)
+&nbsp;&nbsp;&nbsp;[ ![Download](https://api.bintray.com/packages/wu-sheng/skywalking/org.skywalking.apm-toolkit-log4j-1.x/images/download.svg) ](https://bintray.com/wu-sheng/skywalking/org.skywalking.apmg-toolkit-log4j-1.x/_latestVersion)
 
 * Config a layout
 ```properties
-log4j.appender.CONSOLE.layout=com.a.eye.skywalking.toolkit.log.log4j.v1.x.TraceIdPatternLayout
+log4j.appender.CONSOLE.layout=org.skywalking.apm.toolkit.log.log4j.v1.x.TraceIdPatternLayout
 ```
 
 * set `%T` in `layout.ConversionPattern` ( In 2.0-2016, you should use %x, [Why change?](https://github.com/wu-sheng/sky-walking/issues/77) )
