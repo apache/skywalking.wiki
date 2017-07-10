@@ -1,12 +1,12 @@
 * Dependency the toolkit, such as using maven or gradle
 ```xml
    <dependency>
-      <groupId>com.a.eye</groupId>
-      <artifactId>skywalking-toolkit-log4j-2.x</artifactId>
+      <groupId>org.skywalking</groupId>
+      <artifactId>apm-toolkit-log4j-2.x</artifactId>
       <version>{project.release.version}</version>
    </dependency>
 ```
-&nbsp;&nbsp;&nbsp;[ ![Download](https://api.bintray.com/packages/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-log4j-2.x/images/download.svg) ](https://bintray.com/wu-sheng/skywalking/com.a.eye.skywalking-toolkit-log4j-2.x/_latestVersion)
+&nbsp;&nbsp;&nbsp;[ ![Download](https://api.bintray.com/packages/wu-sheng/skywalking/org.skywalking.apm-toolkit-log4j-2.x/images/download.svg) ](https://bintray.com/wu-sheng/skywalking/org.skywalking.apm-toolkit-log4j-2.x/_latestVersion)
 
 * Config the `[%traceId]` pattern in your log4j2.xml
 ```xml
