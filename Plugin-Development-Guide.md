@@ -151,4 +151,28 @@ SpanLayer为我们的特有概念，如果是远程调用类的服务，请设�
 #### 三. 实现自己的拦截器定义
 我们以继承ClassInstanceMethodsEnhancePluginDefine为例（ClassStaticMethodsEnhancePluginDefine十分类似，不再重复描述），描述定义插件的全过程
 
-1. 
+1. 定义目标类名称
+```java
+protected String enhanceClassName()
+```
+指定需要拦截类的完整类名，请使用标准字符串，不要使用`*.class.getName()`(用户环境可能会引起ClassLoader问题)。
+
+1. 定义构造函数拦截点
+```java
+protected ConstructorInterceptPoint[] getConstructorsInterceptPoints();
+
+public interface ConstructorInterceptPoint {
+    /**
+     * Constructor matcher
+     *
+     * @return matcher instance.
+     */
+    ElementMatcher<MethodDescription> getConstructorMatcher();
+
+    /**
+     * @return represents a class name, the class instance must be a instance of
+     * {@link org.skywalking.apm.agent.core.plugin.interceptor.enhance.InstanceConstructorInterceptor}
+     */
+    String getConstructorInterceptor();
+}
+```
