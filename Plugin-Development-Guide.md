@@ -4,7 +4,9 @@
 ### 核心概念
 #### 一. Span
 Span是追踪系统中的通用概念（有时候被翻译成埋点），关于Span的定义，请参考[OpenTracing 中文版](https://github.com/opentracing-contrib/opentracing-specification-zh/blob/master/specification.md#opentracing数据模型)。
-sky-walking作为OpenTracing的支持者，在核心实现中，按照Span的类型
+sky-walking作为OpenTracing的支持者，在核心实现中，与标准有较高的相似度。
+
+我们将span分为三类：
 
 1.1 EntrySpan
 EntrySpan代表一个服务的提供方，即，服务端的入口点。它是每个Java对外服务的入口点。如：Web服务入口就是一个EntrySpan。
@@ -148,7 +150,7 @@ SpanLayer为我们的特有概念，如果是远程调用类的服务，请设�
 
 当然，也可以同时支持实例和静态方法，直接继承ClassEnhancePluginDefine。但是，这种情况很少。
 
-#### 三. 实现自己的拦截器定义
+#### 三. 实现自己的插件定义
 我们以继承ClassInstanceMethodsEnhancePluginDefine为例（ClassStaticMethodsEnhancePluginDefine十分类似，不再重复描述），描述定义插件的全过程
 
 1. 定义目标类名称
@@ -157,22 +159,89 @@ protected String enhanceClassName()
 ```
 指定需要拦截类的完整类名，请使用标准字符串，不要使用`*.class.getName()`(用户环境可能会引起ClassLoader问题)。
 
-1. 定义构造函数拦截点
+注：需根据[#281](https://github.com/wu-sheng/sky-walking/issues/281)情况修改
+
+2. 定义构造函数拦截点
 ```java
-protected ConstructorInterceptPoint[] getConstructorsInterceptPoints();
+protected InstanceMethodsInterceptPoint[] getInstanceMethodsInterceptPoints();
 
-public interface ConstructorInterceptPoint {
+public interface InstanceMethodsInterceptPoint {
     /**
-     * Constructor matcher
+     * class instance methods matcher.
      *
-     * @return matcher instance.
+     * @return methods matcher
      */
-    ElementMatcher<MethodDescription> getConstructorMatcher();
+    ElementMatcher<MethodDescription> getMethodsMatcher();
 
     /**
-     * @return represents a class name, the class instance must be a instance of
-     * {@link org.skywalking.apm.agent.core.plugin.interceptor.enhance.InstanceConstructorInterceptor}
+     * @return represents a class name, the class instance must instanceof InstanceMethodsAroundInterceptor.
      */
-    String getConstructorInterceptor();
+    String getMethodsInterceptor();
+
+    boolean isOverrideArgs();
 }
 ```
+
+返回拦截方法的匹配器，以及对应的拦截类，同样由于潜在的ClassLoader问题，不要使用`*.class.getName()`。如何构建拦截器，请章节"四. 实现拦截器逻辑"。
+
+3. 定义skywalking-plugin.def文件
+```properties
+tomcat-7.x/8.x=org.skywalking.apm.plugin.tomcat78x.define.TomcatInstrumentation
+```
+
+* 插件名称，要求全局唯一，命名规范：目标组件+版本号
+* 插件定义类全名
+
+#### 四. 实现拦截器逻辑
+我们继续以实现实例方法拦截为例，拦截器需要实现org.skywalking.apm.agent.core.plugin.interceptor.enhance.InstanceMethodsAroundInterceptor。
+```java
+/**
+ * A interceptor, which intercept method's invocation. The target methods will be defined in {@link
+ * ClassEnhancePluginDefine}'s subclass, most likely in {@link ClassInstanceMethodsEnhancePluginDefine}
+ *
+ * @author wusheng
+ */
+public interface InstanceMethodsAroundInterceptor {
+    /**
+     * called before target method invocation.
+     *
+     * @param result change this result, if you want to truncate the method.
+     * @throws Throwable
+     */
+    void beforeMethod(EnhancedInstance objInst, String methodName, Object[] allArguments, Class<?>[] argumentsTypes,
+        MethodInterceptResult result) throws Throwable;
+
+    /**
+     * called after target method invocation. Even method's invocation triggers an exception.
+     *
+     * @param ret the method's original return value.
+     * @return the method's actual return value.
+     * @throws Throwable
+     */
+    Object afterMethod(EnhancedInstance objInst, String methodName, Object[] allArguments, Class<?>[] argumentsTypes,
+        Object ret) throws Throwable;
+
+    /**
+     * called when occur exception.
+     *
+     * @param t the exception occur.
+     */
+    void handleMethodException(EnhancedInstance objInst, String methodName, Object[] allArguments, Class<?>[] argumentsTypes,
+        Throwable t);
+}
+```
+
+可以在方法执行前、执行后、执行异常三个点，进行拦截，设置修改方法参数（执行前），并调用核心API，设置追踪逻辑。
+
+### 贡献插件到主仓库
+我们估计大家共同贡献支持各个类库的插件。
+
+大家需支持以下步骤执行：
+1. 在issue页面提出插件扩展需求，对应的版本。
+1. Fork wu-sheng/sky-walking到本地
+1. 在apm-sniffer/apm-sdk-plugin下新建自己的插件模块，模块名为：支持类库名称+版本号
+1. 按照规范开发插件
+1. 完善注释和测试用例
+1. 在本地打包进行集成测试
+1. 提交Pull Request到 wu-sheng/sky-walking，提供插件追踪的截图（拓扑和Trace明细），可独立运行的被追踪程序、docker镜像或docker-compose。
+1. sky-walking project maintainer完成插件审核，确定发布版本，并合并到主仓库。
