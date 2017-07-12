@@ -19,6 +19,8 @@
   * 测试用例
     * [单插件测试用例](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases-chn)
     * [测试应用集群](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster-chn)
+  * 开发指南
+    * [插件开发指南，v3.2+](https://github.com/wu-sheng/sky-walking/wiki/Plugin-Development-Guide)
 * Documents
   * Getting Started
     * [Deploy collector](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
