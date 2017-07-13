@@ -11,6 +11,7 @@
     * [JVM内存管理与GC](https://github.com/wu-sheng/sky-walking/wiki/Memory-Usage-and-GC-info)
   * Application Toolkit，应用程序工具包
     * [概述](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-chn)
+    * [OpenTracing Tracer](https://github.com/wu-sheng/sky-walking/wiki/skywalking-opentracing-chn)
     * 日志组件
       * [log4j组件](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-1.x-chn)
       * [log4j2组件](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x-chn)
