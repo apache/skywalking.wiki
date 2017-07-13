@@ -155,9 +155,25 @@ SpanLayer为我们的特有概念，如果是远程调用类的服务，请设�
 
 1. 定义目标类名称
 ```java
-protected String enhanceClassName()
+protected abstract ClassMatch enhanceClass();
 ```
-指定需要拦截类的完整类名，请使用标准字符串，不要使用`*.class.getName()`(用户环境可能会引起ClassLoader问题)。
+
+ClassMatch反应类的匹配方式，目前提供三种：
+
+* byName，通过类名完整匹配
+* byAnnotation, 通过标注进行匹配
+* bySuper,通过父类或者接口匹配
+
+所有类、接口、标注名称，请使用字符串，不要使用`*.class.getName()`(用户环境可能会引起ClassLoader问题)。
+
+如：
+```java
+@Override
+protected ClassMatch enhanceClassName() {
+    return byName("org.apache.catalina.core.StandardEngineValve");		
+}		      
+
+```
 
 注：需根据[#281](https://github.com/wu-sheng/sky-walking/issues/281)情况修改
 
