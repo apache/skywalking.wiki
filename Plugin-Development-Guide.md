@@ -160,11 +160,14 @@ protected abstract ClassMatch enhanceClass();
 
 ClassMatch反应类的匹配方式，目前提供三种：
 
-* byName，通过类名完整匹配
+* byName, 通过类名完整匹配
 * byAnnotation, 通过标注进行匹配
-* bySuper,通过父类或者接口匹配
+* bySuper, 通过父类或者接口匹配
 
-所有类、接口、标注名称，请使用字符串，不要使用`*.class.getName()`(用户环境可能会引起ClassLoader问题)。
+注意实现：
+* 所有类、接口、标注名称，请使用字符串，不要使用`*.class.getName()`(用户环境可能会引起ClassLoader问题)。
+* byAnnotation不支持继承的标注
+* bySuper，如果存在接口、抽象类、类间的多层继承关系，如果方法复写，则可能造成多层埋点。
 
 如：
 ```java
