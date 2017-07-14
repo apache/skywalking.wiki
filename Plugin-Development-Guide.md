@@ -161,7 +161,8 @@ protected abstract ClassMatch enhanceClass();
 ClassMatch反应类的匹配方式，目前提供三种：
 
 * byName, 通过类名完整匹配
-* byAnnotation, 通过标注进行匹配
+* byClassAnnotation, 通过类标注进行匹配
+* byMethodAnnotation, 通过方法的标注来匹配类
 * bySuper, 通过父类或者接口匹配
 
 注意实现：
