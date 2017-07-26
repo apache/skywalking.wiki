@@ -18,3 +18,9 @@
 4. 返回根目录
 5. 执行`mvn clean package`
 
+### 在IntelliJ IDEA中编译工程
+上述步骤在命令行中，能够很好的编译工程，但导入到编译器中的工程依然会有一些报错，我们需要进行几步简单的操作。
+1. 在IntelliJ Terminal中，执行`mvn compile -Dmaven.test.skip=tru`进行编译
+1. 设置**apm-network/target/generated--sources/protobuf**目录下的`grpc-java`和`java`目录为源码目录
+
+注：从3.2开始，网络通讯协议引入GRPC，所以增加上述的步骤
