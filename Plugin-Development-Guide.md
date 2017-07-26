@@ -15,7 +15,7 @@ EntrySpan代表一个服务的提供方，即，服务端的入口点。它是�
 LocalSpan代表一个普通的Span,代表任意一个本地逻辑块（或方法）
 
 1.3 ExitSpan
-ExitSpan也可以成为LeafSpan(sky-walking的早期版本中的称呼)，代表了一个远程服务的客户端调用。如：一次JDBC调用。
+ExitSpan也可以称为LeafSpan(sky-walking的早期版本中的称呼)，代表了一个远程服务的客户端调用。如：一次JDBC调用。
 
 #### 二. ContextCarrier
 分布式追踪要解决的一个重要问题，就是跨进程的问题，ContextCarrier的概念就是为了解决这种场景。
