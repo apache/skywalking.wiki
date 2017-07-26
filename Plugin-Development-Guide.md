@@ -141,7 +141,7 @@ SpanLayer为我们的特有概念，如果是远程调用类的服务，请设�
 
 ### 开发插件
 #### 一. 简介
-因为所有的程序调用都是基于方法的，所以插件实际上就是基于方法的拦截，类似面向切面变成AOP技术。sky-walking底层已经完成相关的技术封装，所以插件开发者只需要定位需要拦截的类、方法，然后结合上文中的追踪API，即可完成插件的开发。
+因为所有的程序调用都是基于方法的，所以插件实际上就是基于方法的拦截，类似面向切面编程的AOP技术。sky-walking底层已经完成相关的技术封装，所以插件开发者只需要定位需要拦截的类、方法，然后结合上文中的追踪API，即可完成插件的开发。
 
 #### 二. 拦截类型
 根据Java方法，共有三种拦截类型
@@ -166,14 +166,14 @@ protected abstract ClassMatch enhanceClass();
 ClassMatch反应类的匹配方式，目前提供三种：
 
 * byName, 通过类名完整匹配
-* byClassAnnotation, 通过类标注进行匹配
-* byMethodAnnotation, 通过方法的标注来匹配类
-* bySuper, 通过父类或者接口匹配
+* byClassAnnotationMatch, 通过类标注进行匹配
+* byMethodAnnotationMatch, 通过方法的标注来匹配类
+* byHierarchyMatch, 通过父类或者接口匹配
 
 注意实现：
 * 所有类、接口、标注名称，请使用字符串，不要使用`*.class.getName()`(用户环境可能会引起ClassLoader问题)。
-* byAnnotation不支持继承的标注
-* bySuper，如果存在接口、抽象类、类间的多层继承关系，如果方法复写，则可能造成多层埋点。
+* by*AnnotationMatch不支持继承的标注
+* byHierarchyMatch，如果存在接口、抽象类、类间的多层继承关系，如果方法复写，则可能造成多层埋点。
 
 如：
 ```java
@@ -183,8 +183,6 @@ protected ClassMatch enhanceClassName() {
 }		      
 
 ```
-
-注：需根据[#281](https://github.com/wu-sheng/sky-walking/issues/281)情况修改
 
 2. 定义构造函数拦截点
 ```java
