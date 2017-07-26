@@ -264,4 +264,4 @@ public interface InstanceMethodsAroundInterceptor {
 1. 完善注释和测试用例
 1. 在本地打包进行集成测试
 1. 提交Pull Request到 wu-sheng/sky-walking，提供插件追踪的截图（拓扑和Trace明细），可独立运行的被追踪程序、docker镜像或docker-compose。
-1. sky-walking project maintainer完成插件审核，确定发布版本，并合并到主仓库。
+1. sky-walking PMC( Project Management Committee) 成员完成插件审核，确定发布版本，并合并到主仓库。
