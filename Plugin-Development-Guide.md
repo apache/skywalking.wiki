@@ -20,7 +20,7 @@ ExitSpan也可以称为LeafSpan(sky-walking的早期版本中的称呼)，代表
 #### 二. ContextCarrier
 分布式追踪要解决的一个重要问题，就是跨进程的问题，ContextCarrier的概念就是为了解决这种场景。
 
-当发生一**次A->B**的网络调用时：
+当发生一次**A->B**的网络调用时：
 1. 需要在客户端生成(inject操作)ContextCarrier，并序列化成String
 1. 将这个String加入RPC调用的正文（或HEAD）中，传递到服务端
 1. 服务端收到后，转换为新的ContextCarrier
@@ -46,7 +46,12 @@ ExitSpan也可以称为LeafSpan(sky-walking的早期版本中的称呼)，代表
 ```
 
 #### 三. ContextSnapshot
-除了跨进程的RPC调用，另外一种追踪的常见场景是跨线程，单由于跨现场场景的复杂性，我们使用OpenTracing-java的类似语义来处理跨线程问题。
+除了跨进程的RPC调用，另外一种追踪的常见场景是跨线程。跨线程和跨进程有很高的相似度，都是需要完成上下文的传递工作。所以ContextSnapshot具有和ContextCarrier十分类似的API风格。
+
+当发生一次**A->B**的跨线程调用时：
+1. 需要在A线程中通过ContextManager#capture操作生成ContextSnapshot对象实例
+1. 将这个ContextSnapshot对象传递到B线程中
+1. B线程通过ContextManager#continued操作完成上下文传递
 
 ### 核心API
 #### 一. ContextManager
