@@ -23,6 +23,7 @@
   * 开发指南
     * [工程编译指南](https://github.com/wu-sheng/sky-walking/wiki/How-to-build)
     * [插件开发指南，v3.2+](https://github.com/wu-sheng/sky-walking/wiki/Plugin-Development-Guide)
+    * [探针与Collector间网络协议，v3.2+](https://github.com/wu-sheng/sky-walking/wiki/How-to-communicate-with-the-collector%3F)
 * Documents
   * Getting Started
     * [Deploy collector](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
