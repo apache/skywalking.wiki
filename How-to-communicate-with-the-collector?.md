@@ -27,7 +27,7 @@ JSON数组，数组的每个元素，为一个有效的gRPC服务地址。
 
 ## 应用注册服务
 ### 简介
-应用注册服务，是讲手动设计的applicationCode，以及ip:port沟通的服务地址，转换成数字的服务。此服务会在后续的传输过程中，有效降低网络带宽需求。
+应用注册服务，是将手动设计的applicationCode，以及ip:port沟通的服务地址，转换成数字的服务。此服务会在后续的传输过程中，有效降低网络带宽需求。
 
 ### 协议类型
 gRPC服务
@@ -134,3 +134,116 @@ message ApplicationInstanceRecover {
 ```
 - 应用重连服务于**应用注册服务**类似，在gRPC发生重连，并再次连接成功后发送。需包含通过**应用注册服务**获取的applicationInstanceId。
 
+## 服务名注册发现服务
+### 简介
+服务名注册发现服务，是将应用内的服务名（operationName）替换为id的服务。
+
+### 协议类型
+gRPC服务
+
+### 协议内容
+https://github.com/wu-sheng/sky-walking/blob/master/apm-network/src/main/proto/DiscoveryService.proto#L53-L74
+```proto
+//discovery service for ServiceName by Network address or application code
+service ServiceNameDiscoveryService {
+    rpc discovery (ServiceNameCollection) returns (ServiceNameMappingCollection) {
+    }
+}
+
+message ServiceNameCollection {
+    repeated ServiceNameElement elements = 1;
+}
+
+message ServiceNameMappingCollection {
+    repeated ServiceNameMappingElement elements = 1;
+}
+
+message ServiceNameMappingElement {
+    int32 serviceId = 1;
+    ServiceNameElement element = 2;
+}
+
+message ServiceNameElement {
+    string serviceName = 1;
+    int32 applicationId = 2;
+}
+```
+- 可选服务，可有效降低网络消耗，推荐实现。注意，由于部分应用存在URI中夹带参数的情况，请注意限制探针内的缓存容量，防止内存溢出。
+- ServiceNameElement中，applicationId为当前applicationCode对应的id。serviceName一般为对应span的operationName
+
+## JVM指标上报服务
+### 简介
+上报当前实例的JVM信息，每秒上报一次。
+
+### 协议类型
+gRPC服务
+
+### 协议内容
+https://github.com/wu-sheng/sky-walking/blob/master/apm-network/src/main/proto/JVMMetricsService.proto
+```proto
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "org.skywalking.apm.network.proto";
+
+import "Downstream.proto";
+
+service JVMMetricsService {
+    rpc collect (JVMMetrics) returns (Downstream) {
+    }
+}
+
+message JVMMetrics {
+    repeated JVMMetric metrics = 1;
+    int64 applicationInstanceId = 2;
+}
+
+message JVMMetric {
+    int64 time = 1;
+    CPU cpu = 2;
+    repeated Memory memory = 3;
+    repeated MemoryPool memoryPool = 4;
+    repeated GC gc = 5;
+}
+
+message CPU {
+    double usagePercent = 2;
+}
+
+message Memory {
+    bool isHeap = 1;
+    int64 init = 2;
+    int64 max = 3;
+    int64 used = 4;
+    int64 committed = 5;
+}
+
+message MemoryPool {
+    PoolType type = 1;
+    bool isHeap = 2;
+    int64 init = 3;
+    int64 max = 4;
+    int64 used = 5;
+    int64 commited = 6;
+}
+
+enum PoolType {
+    CODE_CACHE_USAGE = 0;
+    NEWGEN_USAGE = 1;
+    OLDGEN_USAGE = 2;
+    SURVIVOR_USAGE = 3;
+    PERMGEN_USAGE = 4;
+    METASPACE_USAGE = 5;
+}
+
+message GC {
+    GCPhrase phrase = 1;
+    int64 count = 2;
+    int64 time = 3;
+}
+
+enum GCPhrase {
+    NEW = 0;
+    OLD = 1;
+}
+```
