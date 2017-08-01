@@ -63,3 +63,74 @@ message ApplicationMapping {
 - 获取ip:port对应的id是可选，但是完成id设置，会有效提高collector处理效率，降低网络消耗。
 
 
+## 应用实例发现服务
+### 简介
+应用实例发现服务存在三个子服务，分别是实例注册服务，实例心跳服务，实例注册重连服务。这三个服务负责获取和保持应用实例在线的功能。
+
+### 协议类型
+gRPC服务
+
+### 实例注册服务
+https://github.com/wu-sheng/sky-walking/blob/master/apm-network/src/main/proto/DiscoveryService.proto#L11-L12
+```proto
+service InstanceDiscoveryService {
+    rpc register (ApplicationInstance) returns (ApplicationInstanceMapping) {
+    }
+}
+
+message ApplicationInstance {
+    int32 applicationId = 1;
+    string agentUUID = 2;
+    int64 registerTime = 3;
+    OSInfo osinfo = 4;
+}
+
+message OSInfo {
+    string osName = 1;
+    string hostname = 2;
+    int32 processNo = 3;
+    repeated string ipv4s = 4;
+}
+
+message ApplicationInstanceMapping {
+    int32 applicationId = 1;
+    int32 applicationInstanceId = 2;
+}
+```
+- agentUUID 由探针生成，需保持唯一性，推荐使用UUID算法。并在应用重启前保持不变
+- applicationId 由**应用注册服务**获取。
+- 服务端返回应用实例id，applicationInstanceId 。后续上报服务使用实例id标识。
+
+### 实例心跳服务
+https://github.com/wu-sheng/sky-walking/blob/master/apm-network/src/main/proto/DiscoveryService.proto#L14-L15
+```proto
+service InstanceDiscoveryService {
+    rpc heartbeat (ApplicationInstanceHeartbeat) returns (Downstream) {
+    }
+}
+
+message ApplicationInstanceHeartbeat {
+    int32 applicationInstanceId = 1;
+    int64 heartbeatTime = 2;
+}
+```
+- 心跳服务每分钟上报一次。
+- 如一分钟内有segment数据上报，则可不必上报心跳。
+
+### 实例注册重连服务
+https://github.com/wu-sheng/sky-walking/blob/master/apm-network/src/main/proto/DiscoveryService.proto#L17-L18
+```proto
+service InstanceDiscoveryService {
+    rpc registerRecover (ApplicationInstanceRecover) returns (Downstream) {
+    }
+}
+
+message ApplicationInstanceRecover {
+    int32 applicationId = 1;
+    int32 applicationInstanceId = 2;
+    int64 registerTime = 3;
+    OSInfo osinfo = 4;
+}
+```
+- 应用重连服务于**应用注册服务**类似，在gRPC发生重连，并再次连接成功后发送。需包含通过**应用注册服务**获取的applicationInstanceId。
+
