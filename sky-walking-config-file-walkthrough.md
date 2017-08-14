@@ -49,4 +49,9 @@ logging.max_file_size=314572800
 
 # The log level. Default is debug.
 logging.level=DEBUG
+
+# Name of disabled plugins.
+# The value spilt by <code>,</code>, if you have multiple plugins need to disable.
+# All plugin names are in the skywalking-plugin.def, which is in the root of agent.jar
+plugin.disabled_plugins=****
 ```
