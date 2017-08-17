@@ -24,6 +24,8 @@
     * [工程编译指南](https://github.com/wu-sheng/sky-walking/wiki/How-to-build)
     * [插件开发指南，v3.2+](https://github.com/wu-sheng/sky-walking/wiki/Plugin-Development-Guide)
     * [探针与Collector间网络协议，v3.2+](https://github.com/wu-sheng/sky-walking/wiki/How-to-communicate-with-the-collector%3F)
+  * FAQ
+    * [探针性能测试报告](https://sky-walking.github.io/Agent-Benchmarks/)
 * Documents
   * Getting Started
     * [Deploy collector](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
@@ -45,6 +47,8 @@
     * [Collector REST-Service [POST] /segments](https://github.com/wu-sheng/sky-walking/wiki/3.0-Collector-TraceSegment-in-JSON-format)
     * [Trace a distributed services chain](https://github.com/wu-sheng/sky-walking/wiki/3.0-Trace-a-distributed-services-chain)
     * [Span tags and logging keys sample tables](https://github.com/wu-sheng/sky-walking/wiki/Span-tags-and-logging-keys-sample-tables)
+  * FAQ
+    * [Performance test report](https://sky-walking.github.io/Agent-Benchmarks/)
 
 ### 2.x Documents
 * [English](https://github.com/wu-sheng/sky-walking/wiki/2.x-Documents#2x) | [中文](https://github.com/wu-sheng/sky-walking/wiki/2.x-Documents#2x-中文文档)
