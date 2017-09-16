@@ -1,3 +1,5 @@
+**3.2版本起合并到apm-toolkit-trace中**
+
 * 使用 maven 和 gradle 依赖相应的工具包
 ```xml
    <dependency>
