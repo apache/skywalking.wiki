@@ -27,6 +27,7 @@
     * [探针与Collector间网络协议，v3.2+](https://github.com/wu-sheng/sky-walking/wiki/How-to-communicate-with-the-collector%3F)
   * FAQ
     * [探针性能测试报告](https://sky-walking.github.io/Agent-Benchmarks/)
+    * [Trace查询有数据，但是没有拓扑图和JVM数据?](https://github.com/wu-sheng/sky-walking/wiki/Trace%E6%9F%A5%E8%AF%A2%E6%9C%89%E6%95%B0%E6%8D%AE%EF%BC%8C%E4%BD%86%E6%98%AF%E6%B2%A1%E6%9C%89%E6%8B%93%E6%89%91%E5%9B%BE%E5%92%8CJVM%E6%95%B0%E6%8D%AE)
 * Documents
   * Getting Started
     * [Deploy collector](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
@@ -44,11 +45,6 @@
   * Test Cases
     * [Single Plugin Test Cases](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases)
     * [Demo Application Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster)
-  * Articles
-    * ["sky-walking.config" file walkthrough](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-config-file-walkthrough)
-    * [Collector REST-Service [POST] /segments](https://github.com/wu-sheng/sky-walking/wiki/3.0-Collector-TraceSegment-in-JSON-format)
-    * [Trace a distributed services chain](https://github.com/wu-sheng/sky-walking/wiki/3.0-Trace-a-distributed-services-chain)
-    * [Span tags and logging keys sample tables](https://github.com/wu-sheng/sky-walking/wiki/Span-tags-and-logging-keys-sample-tables)
   * FAQ
     * [Performance test report](https://sky-walking.github.io/Agent-Benchmarks/)
 
