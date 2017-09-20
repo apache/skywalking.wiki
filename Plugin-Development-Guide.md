@@ -29,20 +29,26 @@ ExitSpan也可以称为LeafSpan(sky-walking的早期版本中的称呼)，代表
 以HTTPComponent调用Tomcat为例：
 1. 客户端（HTTPComponent端）
 ```java
-        final ContextCarrier contextCarrier = new ContextCarrier();
-        AbstractSpan span = null;
-        String remotePeer = httpHost.getHostName() + ":" + httpHost.getPort();
-        span = ContextManager.createExitSpan(url.getPath(), contextCarrier, remotePeer);
-
-        httpRequest.setHeader(Config.Plugin.Propagation.HEADER_NAME, contextCarrier.serialize());
+            span = ContextManager.createExitSpan("/span/operation/name", contextCarrier, "ip:port");
+            CarrierItem next = contextCarrier.items();
+            while (next.hasNext()) {
+                next = next.next();
+                //向HTTP或者其他RPC HEAD中设置上下文
+                heads.put(next.getHeadKey(), next.getHeadValue());
+            }
 ```
 
 2. 服务端（Tomcat端）
 ```java
-        HttpServletRequest request = (HttpServletRequest)allArguments[0];
-        String tracingHeaderValue = request.getHeader(Config.Plugin.Propagation.HEADER_NAME);
-        ContextCarrier contextCarrier = new ContextCarrier().deserialize(tracingHeaderValue);
-        AbstractSpan span = ContextManager.createEntrySpan(request.getRequestURI(), contextCarrier);
+            ContextCarrier contextCarrier = new ContextCarrier();
+            CarrierItem next = contextCarrier.items();
+            while (next.hasNext()) {
+                next = next.next();
+                //从HTTP或者其他RPC HEAD中，根据指定的KEY，提取上下文
+                next.setHeadValue(heads.get(next.getHeadKey()));
+            }
+
+            span = ContextManager.createEntrySpan(“/span/operation/name”, contextCarrier);
 ```
 
 #### 三. ContextSnapshot
