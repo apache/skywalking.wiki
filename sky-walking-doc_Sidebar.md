@@ -37,6 +37,7 @@
     * [Supported middlewares, frameworks and libraries](https://github.com/wu-sheng/sky-walking/wiki/3.1-supported-list)
   * Application Toolkit
     * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
+    * [OpenTracing Tracer](https://github.com/wu-sheng/sky-walking/wiki/skywalking-opentracing)
     * Logging
       * [log4j](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-1.x)
       * [log4j2](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x)
