@@ -18,7 +18,6 @@
       * [log4j2组件](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x-chn)
       * [logback组件](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-logback-1.x-chn)
     * [Trace](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace-chn)
-    * [~~Trace上下文~~](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace-context-chn)
   * 测试用例
     * [单插件测试用例](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases-chn)
     * [测试应用集群](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster-chn)
@@ -43,19 +42,11 @@
       * [log4j2](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x)
       * [logback](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-logback-1.x)
     * [Trace](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace)
-    * [~~Trace Context~~](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace-context)
   * Test Cases
     * [Single Plugin Test Cases](https://github.com/wu-sheng/sky-walking/wiki/Test-Cases)
     * [Demo Application Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster)
   * FAQ
     * [Performance test report](https://sky-walking.github.io/Agent-Benchmarks/)
-
-### 2.x Documents
-* [English](https://github.com/wu-sheng/sky-walking/wiki/2.x-Documents#2x) | [中文](https://github.com/wu-sheng/sky-walking/wiki/2.x-Documents#2x-中文文档)
-
-### 1.0 中文文档
-* 开发者指南
-  * [如果扩展组件](https://github.com/wu-sheng/sky-walking/wiki/1.0-Develop-Guide-of-Plugin)
 
 ### Inform
 * [Roadmap](https://github.com/wu-sheng/sky-walking/wiki/RoadMap)
