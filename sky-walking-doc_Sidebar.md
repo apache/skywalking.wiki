@@ -48,6 +48,3 @@
     * [Demo Application Cluster](https://github.com/wu-sheng/sky-walking/wiki/2.0-Demo-Application-Cluster)
   * FAQ
     * [Performance test report](https://sky-walking.github.io/Agent-Benchmarks/)
-
-### Inform
-* [Roadmap](https://github.com/wu-sheng/sky-walking/wiki/RoadMap)
