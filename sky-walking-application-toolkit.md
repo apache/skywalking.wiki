@@ -1,15 +1,15 @@
 # What's sky-walking application toolkit?
-Sky-walking application toolkit is a batch of library, provided by sky-walking tracer group. Using them, you can create a bridge between you application and sky-walking tracer. 
+Sky-walking application toolkit is a batch of libraries, provided by sky-walking APM group. Using them, you have a bridge between your application and sky-walking APM agent. 
 
 _**Most important**_, they will not trigger any runtime or performance issues for your application, whether sky-walking tracer is active or not. 
 
-# What abilities does the toolkit provide?
-For now (since 2.0-2016), it's a very new characteristic in sky-walking. So it only provide a basic ability, but very important.
-* Allow the common open-source log components to output logs bounding traceid in the context. 
-* Allow to get the traceId of current context, in anywhere of the application code.
+# What does bridge mean?
+As you known, skywalking agent run by -javeagent VM parameter. So you definitely don't need to change even a single line of your codes. But in some cases, you want to do interop with tracing/APM system. This is the moment you want to use application toolkit. 
+e.g.
+1. Integrate trace context(traceId) into your log. [Log4j](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-1.x), [Log4j2](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-log4j-2.x) or [Logback](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-logback-1.x)
+1. Use CNCF OpenTracing for manually instrumentation [OpenTracing Tracer](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace)
+1. Use Skywalking annotation and interop APIs. [Use Trace-Context](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit-trace)
+1. 
 
-So, in 2.0-2016, we provide four application toolkit: toolkit-log4j-1.x, toolkit-log4j-2.x, toolkit-logback-1.x and toolkit-trace-context. All you needs are dependency and config. 
-
-In 2.1-2017, I bring skywalking to join the opentracing `Supported Tracers` list. As your applications or any frameworks, which support opentracing, use OpenTracing API to create span, tag and log, then you can see them in distributed traces.
 
 _**Notice**: all toolkits library is on bitray.com/jcenter. And make sure their version should be as same as the tracer's version._
