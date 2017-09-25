@@ -1,12 +1,11 @@
-Welcome to the sky-walking wiki!
+Welcome to the Skywalking wiki!
 
-Sky-walking is an open source Large-Scale Distributed Systems Tracing Infrastructure, also known a ditributed tracer, based on [Google Dapper Paper: Dapper, a Large-Scale Distributed Systems Tracing Infrastructure](http://research.google.com/pubs/pub36356.html), [read Simplified Chinese Version](http://duanple.blog.163.com/blog/static/70971767201329113141336/)
+**Skywalking** is an APM, application performance monitor, specially for mircro-service and Cloud Native architecture system. It collects all necessary metrics automatically, and also does distributed tracing. Through those traces and metrics, Skywalking detects the relationships among applications and services, aggregates the metrics about them. 
 
-Here, just an abstract. You can go to any document chapters by the [slide bar](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-doc_Sidebar). 😄
+[Skywalking 3 Documents](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-doc_Sidebar#documents)
 
-Chinese Document chapters are also available now.（中文文档已开放，可右侧菜单或[slide bar](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-doc_Sidebar)进入）
 
-All chats should stay on E-mail or gitter. [![Join the chat at https://gitter.im/sky-walking/Lobby](https://badges.gitter.im/sky-walking/Lobby.svg)](https://gitter.im/sky-walking/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+**Skywalking** 是一个APM系统，即应用性能监控系统，为微服务架构和云原生架构系统设计。它通过探针自动收集所需的指标，并进行分布式追踪。通过这些调用链路以及指标，Skywalking APM会感知应用间关系和服务间关系，并针对他们汇集统计指标。
 
-If anyone want to release related articles here, you can open an issue, or mail me.
 
+[Skywalking 3 中文文档](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-doc_Sidebar#%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3)
