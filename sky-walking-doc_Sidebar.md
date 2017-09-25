@@ -31,8 +31,9 @@
     * [Trace查询有数据，但是没有拓扑图和JVM数据?](https://github.com/wu-sheng/sky-walking/wiki/Trace%E6%9F%A5%E8%AF%A2%E6%9C%89%E6%95%B0%E6%8D%AE%EF%BC%8C%E4%BD%86%E6%98%AF%E6%B2%A1%E6%9C%89%E6%8B%93%E6%89%91%E5%9B%BE%E5%92%8CJVM%E6%95%B0%E6%8D%AE)
 * Documents
   * Getting Started
-    * [Deploy collector](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-cluster)
-    * [Deploy javaagent](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-skywalking-agent)
+    * [Quick start](https://github.com/wu-sheng/sky-walking/wiki/Quick-start)
+      * [Deploy collector](https://github.com/wu-sheng/sky-walking/wiki/3.2-Deploy-cluster)
+      * [Deploy javaagent](https://github.com/wu-sheng/sky-walking/wiki/3.2-Deploy-skywalking-agent)
     * [Deploy docker image](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-docker-image)
     * [Supported middlewares, frameworks and libraries](https://github.com/wu-sheng/sky-walking/wiki/3.1-supported-list)
   * Application Toolkit
