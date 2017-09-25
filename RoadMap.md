@@ -1,3 +1,9 @@
+* v3.2.1
+  * Fix bugs of running collector in cluster mode.
+  * New Kernel API for ContextCarrier.
+  * Support Struts2 MVC plugin.
+  * Support Nutz plugin.
+
 * v3.2
   * Provide new agent core, with much better performance and adaptation.
   * Support trace ignore and sample.
