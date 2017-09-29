@@ -35,6 +35,7 @@
       * [Deploy javaagent](https://github.com/wu-sheng/sky-walking/wiki/3.2-Deploy-skywalking-agent)
     * [Deploy docker image](https://github.com/wu-sheng/sky-walking/wiki/3.0-Deploy-docker-image)
     * [Supported middlewares, frameworks and libraries](https://github.com/wu-sheng/sky-walking/wiki/3.2.1-supported-list)
+      * [How to disable plugins?](https://github.com/wu-sheng/sky-walking/wiki/3.2.2-Plugin-list-and-how-to-disable-plugin)
   * Application Toolkit
     * [Overview](https://github.com/wu-sheng/sky-walking/wiki/sky-walking-application-toolkit)
     * [OpenTracing Tracer](https://github.com/wu-sheng/sky-walking/wiki/skywalking-opentracing)
