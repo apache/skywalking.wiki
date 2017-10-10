@@ -1,1 +1,1 @@
-WIKI documents are maintained by [@sky-walking PMC](https://github.com/sky-walking)
+WIKI documents are maintained by [@OpenSkywalking](https://github.com/OpenSkywalking
