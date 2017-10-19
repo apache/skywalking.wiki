@@ -9,24 +9,29 @@ This is the first open edition about `Skywalking 3 Cross Process Propagation Hea
 
 ## Values
 * Trace Segment Id
+
 The trace segment is the unique id for the part of the distributed trace. Each id is only used in a single thread. The id includes three parts(Long), e.g. `"1.2343.234234234`
-  * The first one represents application instance id, which assigned by collector. (most likely just an integer value, would be helpful in protobuf)
-  * The second one represents thread id. (In Java most likely just an integer value, would be helpful in protobuf)
-  * The third one also has two parts
+  1) The first one represents application instance id, which assigned by collector. (most likely just an integer value, would be helpful in protobuf)
+  2) The second one represents thread id. (In Java most likely just an integer value, would be helpful in protobuf)
+  3) The third one also has two parts
      1) A timestamp, measured in milliseconds
      2) A seq, in current thread, between 0(included) and 9999(included)
 If you are using other language, you can generate your own id, but make sure it is unique and combined by three longs.
 
 * Span Id
+
 An integer, unique in a trace segment. Start with 0;
 
 * Parent Application Instance
+
 The instance id of the parent node, e.g. for a server of RPC, this id is from the client application instance id.
 
 * Entry Application Instance
+
 The instance id of the entry application. e.g. A distributed trace `A->B->C`, the id is from `A`.
 
 * Peer Host
+
 The peer host from client side. e.g. client uses `182.14.39.1:9080` to access server, this ip:port is the peer host.
 
 * Entry Span Operation Name of First Trace Segment
