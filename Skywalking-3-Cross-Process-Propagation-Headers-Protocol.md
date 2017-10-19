@@ -16,6 +16,7 @@ The trace segment is the unique id for the part of the distributed trace. Each i
   3) The third one also has two parts
      1) A timestamp, measured in milliseconds
      2) A seq, in current thread, between 0(included) and 9999(included)
+
 If you are using other language, you can generate your own id, but make sure it is unique and combined by three longs.
 
 * Span Id
