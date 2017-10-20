@@ -11,40 +11,46 @@
 ## Values
 * Trace Segment Id
 
-The trace segment is the unique id for the part of the distributed trace. Each id is only used in a single thread. The id includes three parts(Long), e.g. `"1.2343.234234234`
-  1) The first one represents application instance id, which assigned by collector. (most likely just an integer value, would be helpful in protobuf)
-  2) The second one represents thread id. (In Java most likely just an integer value, would be helpful in protobuf)
-  3) The third one also has two parts
-     1) A timestamp, measured in milliseconds
-     2) A seq, in current thread, between 0(included) and 9999(included)
-Trace segment，即分布式调用链片段。
+Trace segment，即分布式调用链片段。这个ID为此调用链片段全局唯一ID。此ID由一次分布式调用链的一个线程执行过程独享（在Java模型中）。ID由三个Long型组成，如： `"1.2343.234234234`
+  1) 第一部分代表应用的实例ID(`application instance id`)，此ID通过注册接口由Collector分配。一般取值范围为整形，利于protobuf传输。
+  2) 第二部分为线程号，Java模型中，一般也是整形。
+  3) 第三部分又由两部分组成
+     1) 时间戳，单位毫秒
+     2) 线程内的自增序列。0到9999之间。
 
-If you are using other language, you can generate your own id, but make sure it is unique and combined by three longs.
+如果你使用其他语言实现探针，你只需要保证你的ID由三个Long型构成，并全局唯一，不必完全遵守Java的ID生成规则。
+
 
 * Span Id
 
-An integer, unique in a trace segment. Start with 0;
+一个整数，在trace segment内唯一，从0开始自增。
 
 * Parent Application Instance
 
-The instance id of the parent node, e.g. for a server of RPC, this id is from the client application instance id.
+父级应用节点的应用实例ID。如：在一个RPC调用中，HEAD中是客户端的应用实例ID。
 
 * Entry Application Instance
 
-The instance id of the entry application. e.g. A distributed trace `A->B->C`, the id is from `A`.
+入口应用节点的应用实例ID。如：在一个分布式链路`A->B->C`中，此字段为`A`应用的实例ID。
 
 * Peer Host
 
-The peer-host/peer-id from client side. e.g. client uses `182.14.39.1:9080` to access server, this ip:port is the peer host.
+服务端的Peer Host或Peer Id。如：客户端使用`182.14.39.1:9080`服务端，则这个就是对应的Peer Host。
+
+_此值可以通过Collector服务获得对应的ID。如果非ID，则使用`#`开头，如果使用ID，则为整数类型。_
 
 * Entry Span Operation Name of First Trace Segment
 
-The operation name/id propagates from `Entry Application Instance`.
+调用链入口节点的应用实例下,入口Span的operation name或id。
+
+_此值可以通过Collector服务获得对应的ID。如果非ID，则使用`#`开头，如果使用ID，则为整数类型。_
 
 * Entry Span Operation Name of Parent Trace Segment
 
-The operation name/id propagates from `Parent Application Instance`.
+调用链父级节点的应用实例下,入口Span的operation name或id。
+
+_此值可以通过Collector服务获得对应的ID。如果非ID，则使用`#`开头，如果使用ID，则为整数类型。_
 
 * Distributed Trace Id
 
-The distributed trace id of the whole trace, if in a batch process, it comes from the trace of first batch producer. The rule is as same as `Trace Segment Id` with three Longs.
+分布式链路ID一般是整个调用链的全局唯一ID。如果针对批量消费情况，这个ID是批量中，第一个生产者的trace ID。此ID生成规则和`Trace Segment Id`一致，由三个Long型数字构成。
