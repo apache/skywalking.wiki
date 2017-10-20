@@ -48,5 +48,7 @@
   * Test Cases
     * [Single Plugin Test Cases](https://github.com/OpenSkywalking/skywalking/wiki/Test-Cases)
     * [Demo Application Cluster](https://github.com/OpenSkywalking/skywalking/wiki/2.0-Demo-Application-Cluster)
+  * Development Guides
+    * [Skywalking 3 Cross Process Propagation Headers Protocol, v1.0](https://github.com/OpenSkywalking/skywalking/wiki/Skywalking-3-Cross-Process-Propagation-Headers-Protocol)
   * FAQ
     * [Performance test report](https://skywalkingtest.github.io/Agent-Benchmarks/)
