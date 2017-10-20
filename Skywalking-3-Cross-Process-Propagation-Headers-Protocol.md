@@ -35,19 +35,19 @@ The instance id of the entry application. e.g. A distributed trace `A->B->C`, th
 
 The peer-host/peer-id from client side. e.g. client uses `182.14.39.1:9080` to access server, this ip:port is the peer host.
 
-_This value can use exchange/compress collector service to get the id(integer) to represent the string. If you use the string, it must start with `#`, others use integer directly.
+_This value can use exchange/compress collector service to get the id(integer) to represent the string. If you use the string, it must start with `#`, others use integer directly._
 
 * Entry Span Operation Name of First Trace Segment
 
 The operation name/id of entry span propagates from `Entry Application Instance`.
 
-_This value can use exchange/compress collector service to get the id(integer) to represent the string. If you use the string, it must start with `#`, others use integer directly.
+_This value can use exchange/compress collector service to get the id(integer) to represent the string. If you use the string, it must start with `#`, others use integer directly._
 
 * Entry Span Operation Name of Parent Trace Segment
 
 The operation name/id of entry span propagates from `Parent Application Instance`.
 
-_This value can use exchange/compress collector service to get the id(integer) to represent the string. If you use the string, it must start with `#`, others use integer directly.
+_This value can use exchange/compress collector service to get the id(integer) to represent the string. If you use the string, it must start with `#`, others use integer directly._
 
 * Distributed Trace Id
 
