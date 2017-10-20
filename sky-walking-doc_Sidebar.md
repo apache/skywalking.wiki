@@ -24,7 +24,8 @@
     * [测试应用集群](https://github.com/OpenSkywalking/skywalking/wiki/2.0-Demo-Application-Cluster-chn)
   * 开发指南
     * [工程编译指南](https://github.com/OpenSkywalking/skywalking/wiki/How-to-build)
-    * [插件开发指南，v3.2+](https://github.com/OpenSkywalking/skywalking/wiki/Plugin-Development-Guide)
+    * [插件开发指南](https://github.com/OpenSkywalking/skywalking/wiki/Plugin-Development-Guide)
+    * [跨进程追踪上下文传递协议](https://github.com/OpenSkywalking/skywalking/wiki/Skywalking-3-Cross-Process-Propagation-Headers-Protocol-CN)
     * [探针与Collector间网络协议，v3.2+](https://github.com/OpenSkywalking/skywalking/wiki/How-to-communicate-with-the-collector%3F)
   * FAQ
     * [探针性能测试报告](https://skywalkingtest.github.io/Agent-Benchmarks/)
