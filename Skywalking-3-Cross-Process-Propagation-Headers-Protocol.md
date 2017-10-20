@@ -33,8 +33,16 @@ The instance id of the entry application. e.g. A distributed trace `A->B->C`, th
 
 * Peer Host
 
-The peer host from client side. e.g. client uses `182.14.39.1:9080` to access server, this ip:port is the peer host.
+The peer-host/peer-id from client side. e.g. client uses `182.14.39.1:9080` to access server, this ip:port is the peer host.
 
 * Entry Span Operation Name of First Trace Segment
+
+The operation name/id propagates from `Entry Application Instance`.
+
 * Entry Span Operation Name of Parent Trace Segment
-* Distributed Distributed Trace Id
+
+The operation name/id propagates from `Parent Application Instance`.
+
+* Distributed Trace Id
+
+The distributed trace id of the whole trace, if in a batch process, it comes from the trace of first batch producer. The rule is as same as `Trace Segment Id` with three Longs.
