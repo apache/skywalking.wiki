@@ -2,10 +2,10 @@
 ## 中文文档
   * [项目简介](https://github.com/OpenSkywalking/skywalking/wiki/sky-walking-documents-zh-contents)
   * [快速入门](https://github.com/OpenSkywalking/skywalking/wiki/Quick-start-chn)
-    * [部署collector](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-部署collector)
+    * [部署collector](https://github.com/OpenSkywalking/skywalking/wiki/3.2-部署collector)
     * [部署探针Agent](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-部署探针Agent)
   * [部署Collector镜像](https://github.com/OpenSkywalking/skywalking/wiki/3.2-部署Collector镜像)
-  * [中间件，框架与类库支持列表](https://github.com/OpenSkywalking/skywalking/wiki/3.2.1-supported-list)
+  * [中间件，框架与类库支持列表](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-supported-list)
     * [如何关闭特定插件](https://github.com/OpenSkywalking/skywalking/wiki/3.2.2-Plugin-list-and-how-to-disable-plugin-zh)
   * APM相关介绍资料
     * [APM简介（百度百科）](http://baike.baidu.com/link?url=HizLjnUrwvXqPQ4fZH_MA81MA7R_sE-kpdEIfuUHf-yNHhPiEkA97_7FshVR6raiZL6pvbChTZSIgrC1lY6lhq)
@@ -33,10 +33,10 @@
 ## Documents
   * Getting Started
     * [Quick start](https://github.com/OpenSkywalking/skywalking/wiki/Quick-start)
-      * [Deploy collector](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-Deploy-cluster)
+      * [Deploy collector](https://github.com/OpenSkywalking/skywalking/wiki/3.2-Deploy-cluster)
       * [Deploy javaagent](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-Deploy-skywalking-agent)
     * [Deploy docker image](https://github.com/OpenSkywalking/skywalking/wiki/3.0-Deploy-docker-image)
-    * [Supported middlewares, frameworks and libraries](https://github.com/OpenSkywalking/skywalking/wiki/3.2.1-supported-list)
+    * [Supported middlewares, frameworks and libraries](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-supported-list)
       * [How to disable plugins?](https://github.com/OpenSkywalking/skywalking/wiki/3.2.2-Plugin-list-and-how-to-disable-plugin)
   * Application Toolkit
     * [Overview](https://github.com/OpenSkywalking/skywalking/wiki/sky-walking-application-toolkit)
