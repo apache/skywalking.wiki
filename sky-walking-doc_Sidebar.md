@@ -2,7 +2,8 @@
 ## 中文文档
   * [项目简介](https://github.com/OpenSkywalking/skywalking/wiki/sky-walking-documents-zh-contents)
   * [快速入门](https://github.com/OpenSkywalking/skywalking/wiki/Quick-start-chn)
-    * [部署collector](https://github.com/OpenSkywalking/skywalking/wiki/3.2-部署collector)
+    * [部署单机collector](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-%E5%8D%95%E6%9C%BA%E6%A8%A1%E5%BC%8F%E9%83%A8%E7%BD%B2Collector)
+    * [部署集群collector]()
     * [部署探针Agent](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-部署探针Agent)
   * [部署Collector镜像](https://github.com/OpenSkywalking/skywalking/wiki/3.2-部署Collector镜像)
   * [中间件，框架与类库支持列表](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-supported-list)
