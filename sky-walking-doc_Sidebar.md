@@ -34,7 +34,8 @@
 ## Documents
   * Getting Started
     * [Quick start](https://github.com/OpenSkywalking/skywalking/wiki/Quick-start)
-      * [Deploy collector](https://github.com/OpenSkywalking/skywalking/wiki/3.2-Deploy-cluster)
+      * [Deploy Standalone mode collector](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-Deploy-collector-in-standalong-mode)
+      * [Deploy Cluster mode collector](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-Deploy-cluster)
       * [Deploy javaagent](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-Deploy-skywalking-agent)
     * [Deploy docker image](https://github.com/OpenSkywalking/skywalking/wiki/3.0-Deploy-docker-image)
     * [Supported middlewares, frameworks and libraries](https://github.com/OpenSkywalking/skywalking/wiki/3.2.3-supported-list)
