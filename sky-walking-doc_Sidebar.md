@@ -31,6 +31,7 @@
   * FAQ
     * [探针性能测试报告](https://skywalkingtest.github.io/Agent-Benchmarks/)
     * [Trace查询有数据，但是没有拓扑图和JVM数据?](https://github.com/OpenSkywalking/skywalking/wiki/Trace%E6%9F%A5%E8%AF%A2%E6%9C%89%E6%95%B0%E6%8D%AE%EF%BC%8C%E4%BD%86%E6%98%AF%E6%B2%A1%E6%9C%89%E6%8B%93%E6%89%91%E5%9B%BE%E5%92%8CJVM%E6%95%B0%E6%8D%AE)
+    * [加载探针，Console被GRPC日志刷屏](https://github.com/OpenSkywalking/skywalking/wiki/加载探针，Console被GRPC日志刷屏)
 ## Documents
   * Getting Started
     * [Quick start](https://github.com/OpenSkywalking/skywalking/wiki/Quick-start)
