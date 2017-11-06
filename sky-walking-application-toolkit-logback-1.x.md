@@ -18,5 +18,13 @@
         </encoder>
     </appender>
 ```
+* logback MDC
+```xml
+<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+     <layout class="org.skywalking.apm.toolkit.log.logback.v1.x.mdc.TraceIdMDCPatternLogbackLayout">
+            <Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS}  %X{tid} %-5level %logger{36} -%msg%n</Pattern>
+     </layout>
+</appender>
+```
 
 * When you use `-javaagent` to active the sky-waking tracer, logback will output **traceId**, if it existed. If the tracer is inactive, the output will be `TID: N/A`.
