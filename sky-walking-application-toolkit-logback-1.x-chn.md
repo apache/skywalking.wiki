@@ -18,5 +18,13 @@
         </encoder>
     </appender>
 ```
+* logback MDC
+```xml
+<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+     <layout class="org.skywalking.apm.toolkit.log.logback.v1.x.mdc.TraceIdMDCPatternLogbackLayout">
+            <Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS}  %X{tid} %-5level %logger{36} -%msg%n</Pattern>
+     </layout>
+</appender>
+```
 
 * 当你使用`-javaagent`参数激活sky-walking的探针, 如果当前上下文中存在traceid，logback将在输出**traceId**。如果探针没有被激活，将输出`TID: N/A`.
